@@ -1,0 +1,15 @@
+class SingleClass():
+    def functionOne(x, y):
+        result = x ** y
+
+        return result
+    
+    def funcitionTwo(car, color, x, y):
+
+        firstCar = str(x) + car + color
+        secondCar = str(y) + car + color
+
+        return firstCar, secondCar
+    
+    test = print(functionOne(3, 6))
+    test2 = print(funcitionTwo("toyota", "red", 5, 78))
